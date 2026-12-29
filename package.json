@@ -1,0 +1,33 @@
+{
+  "name": "art-system-back-end",
+  "version": "0.1.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Gonzalo Agustín Panero - DeepDev Studio <contact@deepdevstudio.com>",
+  "license": "SEE LICENSE IN LICENSE",
+  "description": "",
+  "private": true,
+  "dependencies": {
+    "@getbrevo/brevo": "^6.5.0",
+    "axios": "^1.23.0",
+    "body-parser": "^2.4.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "csv-parser": "^3.2.1",
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "firebase": "^12.19.0",
+    "firebase-admin": "^13.10.0",
+    "googleapis": "^178.0.0",
+    "mongodb": "^7.10.1",
+    "mongoose": "^9.13.7",
+    "multer": "^2.5.0",
+    "nodemailer": "^7.0.13",
+    "pdf-lib": "^1.17.1"
+  }
+}
